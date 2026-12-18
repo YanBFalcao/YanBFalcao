@@ -60,15 +60,7 @@
 * 
 
 #### 🛒 E-commerce
-<img height="58" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/woocommerce/woocommerce-plain-wordmark.svg" alt="VS Code" title="VS Code" />
-
 <img height="58" src="./assets/icons/WOOCOMMERCE.svg" alt="VS Code" title="VS Code" />
-
-
-
-<img height="58" src="./assets/icons/WOOCOMMERCE.svg" alt="WooCommerce" title="WooCommerce" />
-<img height="58" src="./assets/icons/MERCADO%20LIVRE.svg" alt="Mercado Livre" title="Mercado Livre" />
-<img height="58" src="./assets/icons/SHOPEE.svg" alt="Shopee" title="Shopee" />
 
 #### 💰 Financeiro
 * 
