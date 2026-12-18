@@ -60,9 +60,11 @@
 * 
 
 #### 🛒 E-commerce
-<img height="58" src="./assets/icons/WOOCOMMERCE.svg" alt="WooCommerce" title="WooCommerce" />
-<img height="58" src="./assets/icons/MERCADO%20LIVRE.svg" alt="Mercado Livre" title="Mercado Livre" />
-<img height="58" src="./assets/icons/SHOPEE.svg" alt="Shopee" title="Shopee" />
+<p align="left">
+  <img height="58" src="./assets/icons/WOOCOMMERCE.svg" alt="WooCommerce" title="WooCommerce" />&nbsp;&nbsp;
+  <img height="58" src="./assets/icons/MERCADO%20LIVRE.svg" alt="Mercado Livre" title="Mercado Livre" />&nbsp;&nbsp;
+  <img height="58" src="./assets/icons/SHOPEE.svg" alt="Shopee" title="Shopee" />
+</p>
 
 #### 💰 Financeiro
 * 
