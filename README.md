@@ -62,8 +62,18 @@
 #### 🛒 E-commerce
 <p align="left">
   <img height="58" src="./assets/icons/WOOCOMMERCE.svg" alt="WooCommerce" title="WooCommerce" />&nbsp;&nbsp;
+</p>
+
+#### 🏪 Marketplaces
+<p align="left">
   <img height="58" src="./assets/icons/MERCADO%20LIVRE.svg" alt="Mercado Livre" title="Mercado Livre" />&nbsp;&nbsp;
   <img height="58" src="./assets/icons/SHOPEE.svg" alt="Shopee" title="Shopee" />
+</p>
+
+### HUBs de Integração eCommerce
+#### 🏪 Marketplaces
+<p align="left">
+
 </p>
 
 #### 💰 Financeiro
@@ -75,8 +85,7 @@
 #### 🚚 Logística
 * 
 
-#### 🏪 Marketplaces
-* 
+
 
 #### 💳 PDV
 * 
