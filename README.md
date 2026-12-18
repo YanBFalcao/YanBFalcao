@@ -18,13 +18,15 @@
 
 </div>
 
----
 
 ### 🚀 Sobre a minha atuação
 
-> Atuo na implantação, parametrização, homologação e sustentação de ERPs (UNO ERP), conectando e-commerces, hubs e CRMs via APIs REST/JSON, SQL e automações com n8n. Não sou desenvolvedor de software tradicional, mas uso ferramentas de IA e Vibe Coding (Lovable, Claude, Gemini e ChatGPT) na prática para prototipagem, fluxos, criação de soluções e apoio operacional, além de análise e diagnóstico via logs em Linux/Java, Go-Live e Customer Success.
+<blockquote>
+  <p align="justify">
+    Atuo na implantação, parametrização, homologação e sustentação de ERPs (UNO ERP), conectando e-commerces, hubs e CRMs via APIs REST/JSON, SQL e automações com n8n. Não sou desenvolvedor de software tradicional, mas uso ferramentas de IA e Vibe Coding (Lovable, Claude, Gemini e ChatGPT) na prática para prototipagem, fluxos, criação de soluções e apoio operacional, além de análise e diagnóstico via logs em Linux/Java, Go-Live e Customer Success.
+  </p>
+</blockquote>
 
----
 
 ### 🤖 IA & Vibe Coding no dia a dia
 
