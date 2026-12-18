@@ -31,8 +31,8 @@
 ### 🤖 IA & Vibe Coding no dia a dia
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Lovable-Vibe%20Coding-FF6B6B?style=for-the-badge&logo=lightning&logoColor=white" alt="Lovable"/><br>
-  <img src="https://img.shields.io/badge/Claude-Anthropic-D97757?style=for-the-badge&logo=anthropic&logoColor=white" alt="Claude"/>
+  <img src="https://img.shields.io/badge/Lovable-Vibe%20Coding-FF6B6B?style=for-the-badge&logo=lightning&logoColor=white" alt="Lovable"/>
+  <img src="https://img.shields.io/badge/Claude-Anthropic-D97757?style=for-the-badge&logo=anthropic&logoColor=white" alt="Claude"/><br>
   <img src="https://img.shields.io/badge/Gemini-Google-4285F4?style=for-the-badge&logo=googlegemini&logoColor=white" alt="Gemini"/>
   <img src="https://img.shields.io/badge/ChatGPT-OpenAI-10A37F?style=for-the-badge&logo=openai&logoColor=white" alt="ChatGPT"/>
   <img src="https://img.shields.io/badge/n8n-Workflows-EA4B71?style=for-the-badge&logo=n8n&logoColor=white" alt="n8n"/>
