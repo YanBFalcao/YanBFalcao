@@ -1,60 +1,51 @@
-# Hey guys! I'm Yan Falcão 👨🏻‍💻🤘🏼
-(Java | Sprint Boot | HTML | MySQL | React | Python | Linux | ERP)
+<div align="center">
 
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=yanbfalcao&hide_progress=false&theme=dracula)
-<br></br>
+  <a href="https://git.io/typing-svg">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1400&color=58A6FF&center=true&vCenter=true&width=760&lines=Hey+guys!+I'm+Yan+Falc%C3%A3o+%F0%9F%91%A8%F0%9F%8F%BB%E2%80%8D%F0%9F%92%BB;Analista+de+Implanta%C3%A7%C3%A3o+de+Sistemas+%26+Integra%C3%A7%C3%B5es+ERP;APIs+REST+%7C+SQL+%7C+n8n+%7C+IA+%26+Vibe+Coding" alt="Typing SVG" />
+  </a>
 
-*************
-### As ERP extension implementation technician, i use the tools:
+  <br/>
 
-<div style="display: inline_block">
-  <img heigh="100" width="100" align="center" alt="html5" src=https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original-wordmark.svg>
-  </img>
-  <img heigh="85" width="85" align="center" alt="html5" src=https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original-wordmark.svg>
-  </img>
-  <img heigh="75" width="75" align="center" alt="html5" src=https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg>
-  </img>
-  <img heigh="75" width="75" align="center" alt="html5" src=https://cdn.jsdelivr.net/gh/devicons/devicon/icons/windows8/windows8-original.svg>
-  </img>
-  <img heigh="85" width="85" align="center" alt="html5" src=https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jenkins/jenkins-original.svg>
-  </img>
-  <img heigh="85" width="85" align="center" alt="html5" src=https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original-wordmark.svg>
-  <img heigh="85" width="85" align="center" alt="html5" src=https://cdn.jsdelivr.net/gh/devicons/devicon/icons/putty/putty-original.svg>
-  </img>
-  <img heigh="85" width="85" align="center" alt="html5" src=https://cdn.jsdelivr.net/gh/devicons/devicon/icons/magento/magento-original-wordmark.svg>
-  </img>
-  <img heigh="85" width="85" align="center" alt="html5" src=https://cdn.jsdelivr.net/gh/devicons/devicon/icons/woocommerce/woocommerce-original-wordmark.svg>
-  </img>    
+  <a href="https://www.linkedin.com/in/yanfalcao/">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+  </a>
+  <a href="https://github.com/YanBFalcao">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+  </a>
+  <a href="mailto:yan-work@hotmail.com">
+    <img src="https://img.shields.io/badge/Email-0078D4?style=for-the-badge&logo=microsoftoutlook&logoColor=white" alt="Email"/>
+  </a>
+
 </div>
-<br>
 
-*************
-### I'm currently studying:
+---
 
-<div>
-  <img heigh="85" width="85" align="center" alt="html5" src=https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original-wordmark.svg>
-  </img>
-  <img heigh="85" width="85" align="center" alt="html5" src=https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg>
-  </img>
-  <img heigh="85" width="85" align="center" alt="html5" src=https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg>
-  </img>
-  <img heigh="85" width="85" align="center" alt="html5" src=https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg>
-  </img>
-  <img heigh="85" width="85" align="center" alt="html5" src=https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original-wordmark.svg>
-  </img>
-  <img heigh="85" width="85" align="center" alt="html5" src=https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original-wordmark.svg>
-  </img>
-  <img heigh="85" width="85" align="center" alt="html5" src=https://cdn.jsdelivr.net/gh/devicons/devicon/icons/spring/spring-original-wordmark.svg>
-  </img>
-</div>
-<br>
+### 🚀 Sobre a minha atuação
 
-*************
-### Minhas redes Sociais:
+> Atuo na implantação, parametrização, homologação e sustentação de ERPs (UNO ERP), conectando e-commerces, hubs e CRMs via APIs REST/JSON, SQL e automações com n8n. Não sou desenvolvedor de software tradicional, mas uso ferramentas de IA e Vibe Coding (Lovable, Claude, Gemini e ChatGPT) na prática para prototipagem, fluxos, criação de soluções e apoio operacional, além de análise e diagnóstico via logs em Linux/Java, Go-Live e Customer Success.
 
-<div style="display: inline_block">
-  <img heigh="85" width="85" align="center" alt="html5" src=https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original-wordmark.svg>
-  </img>
-  <img heigh="85" width="85" align="center" alt="html5" src=https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linkedin/linkedin-original.svg>
-  </img>
-</div>
+---
+
+### 🤖 IA & Vibe Coding no dia a dia
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Lovable-Vibe%20Coding-FF6B6B?style=for-the-badge&logo=lightning&logoColor=white" alt="Lovable"/>
+  <img src="https://img.shields.io/badge/Claude-Anthropic-D97757?style=for-the-badge&logo=anthropic&logoColor=white" alt="Claude"/>
+  <img src="https://img.shields.io/badge/Gemini-Google-4285F4?style=for-the-badge&logo=googlegemini&logoColor=white" alt="Gemini"/>
+  <img src="https://img.shields.io/badge/ChatGPT-OpenAI-10A37F?style=for-the-badge&logo=openai&logoColor=white" alt="ChatGPT"/>
+  <img src="https://img.shields.io/badge/n8n-Workflows-EA4B71?style=for-the-badge&logo=n8n&logoColor=white" alt="n8n"/>
+</p>
+
+<details>
+  <summary><b>Ver como aplico cada ferramenta na rotina de implantação</b></summary>
+  <br/>
+
+  * **Lovable:** prototipagem rápida e validação visual de ideias/soluções sob demanda.
+  * **Claude:** revisão de documentação técnica, organização de fluxos e leitura crítica de cenários.
+  * **Gemini:** síntese de informações, pesquisa ágil e apoio em rotinas de trabalho.
+  * **ChatGPT:** rascunhos de prompts, interpretação de payloads/erros e checklists de homologação.
+  * **n8n:** orquestração de webhooks, automações operacionais e integrações entre serviços.
+
+</details>
+
+---
