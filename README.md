@@ -50,6 +50,11 @@
 
 ### 🛠️ Ferramentas & Diagnóstico
 
+####  👨🏻‍💻 Dev
+<p align="left">
+
+</p>
+
 #### 💬 Atendimento
 
 
@@ -61,13 +66,17 @@
 
 #### 🛒 E-commerce
 <p align="left">
-  <img height="58" src="./assets/icons/WOOCOMMERCE.svg" alt="WooCommerce" title="WooCommerce" />&nbsp;&nbsp;
+  <img height="50" src="./assets/icons/WOOCOMMERCE.svg" alt="WooCommerce" title="WooCommerce" />&nbsp;&nbsp;
+
+  
 </p>
 
 #### 🏪 Marketplaces e HUBs
 <p align="left">
-  <img height="58" src="./assets/icons/MERCADO%20LIVRE.svg" alt="Mercado Livre" title="Mercado Livre" />&nbsp;&nbsp;
-  <img height="58" src="./assets/icons/SHOPEE.svg" alt="Shopee" title="Shopee" />
+  <img height="50" src="./assets/icons/MERCADO%20LIVRE.svg" alt="Mercado Livre" title="Mercado Livre" />&nbsp;&nbsp;
+  <img height="50" src="./assets/icons/SHOPEE.svg" alt="Shopee" title="Shopee" />
+
+  
 </p>
 
 #### 💰 Financeiro
@@ -79,15 +88,11 @@
 #### 🚚 Logística
 
 
-
 #### 💳 PDV
 
 
 #### ⚙️ Serviços
 
-
-#### 🧩 Outros
-*
 
 ---
 
