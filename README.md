@@ -51,47 +51,40 @@
 ### 🛠️ Ferramentas & Diagnóstico
 
 #### 💬 Atendimento
-* 
+
 
 #### 🤝 CRM & Vendas
-* 
+
 
 #### 📊 Contábil
-* 
+
 
 #### 🛒 E-commerce
 <p align="left">
   <img height="58" src="./assets/icons/WOOCOMMERCE.svg" alt="WooCommerce" title="WooCommerce" />&nbsp;&nbsp;
 </p>
 
-#### 🏪 Marketplaces
+#### 🏪 Marketplaces e HUBs
 <p align="left">
   <img height="58" src="./assets/icons/MERCADO%20LIVRE.svg" alt="Mercado Livre" title="Mercado Livre" />&nbsp;&nbsp;
   <img height="58" src="./assets/icons/SHOPEE.svg" alt="Shopee" title="Shopee" />
 </p>
 
-### HUBs de Integração eCommerce
-#### 🏪 Marketplaces
-<p align="left">
-
-</p>
-
 #### 💰 Financeiro
-* 
+
 
 #### 🧾 Fiscal
-* 
+
 
 #### 🚚 Logística
-* 
 
 
 
 #### 💳 PDV
-* 
+
 
 #### ⚙️ Serviços
-* 
+
 
 #### 🧩 Outros
 *
