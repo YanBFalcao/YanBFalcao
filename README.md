@@ -93,6 +93,6 @@
 
 ![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=YanBFalcao)
 
-
+![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=YanBFalcao&hide_progress=true)
 
 </p>
