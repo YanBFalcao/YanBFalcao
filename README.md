@@ -30,19 +30,11 @@
 ---
 ### 🤖 IA & Vibe Coding no dia a dia
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Lovable-Vibe%20Coding-FF6B6B?style=for-the-badge&logo=lightning&logoColor=white" alt="Lovable"/>
-  <img src="https://img.shields.io/badge/Claude-Anthropic-D97757?style=for-the-badge&logo=anthropic&logoColor=white" alt="Claude"/>
-  <img src="https://img.shields.io/badge/Gemini-Google-4285F4?style=for-the-badge&logo=googlegemini&logoColor=white" alt="Gemini"/>
-  <img src="https://img.shields.io/badge/ChatGPT-OpenAI-10A37F?style=for-the-badge&logo=openai&logoColor=white" alt="ChatGPT"/>
-  <img src="https://img.shields.io/badge/n8n-Workflows-EA4B71?style=for-the-badge&logo=n8n&logoColor=white" alt="n8n"/>
-</p>
-
-* <img height="20" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/claude/claude-original.svg" alt="Claude" title="Claude" /> **Claude:** Revisão de documentação técnica, organização de fluxos e leitura crítica de cenários.
-* <img height="20" src="https://cdn.simpleicons.org/n8n/EA4B71" alt="n8n" title="n8n" /> **n8n:** Orquestração de webhooks, automações operacionais e integrações entre serviços.
-* <img height="20" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/lovable/lovable-original.svg" alt="Claude" title="Claude" /> **Lovable:** Prototipagem rápida e validação visual de ideias/soluções sob demanda.
-* <img height="20" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/google/google-original.svg" alt="Gemini" title="Gemini" /> **Gemini:** Síntese de informações, pesquisa ágil e apoio em rotinas de trabalho.
-* <img height="20" src="./assets/icons/CHATGPT2.svg" alt="ChatGPT" title="ChatGPT" /> **ChatGPT:** Rascunhos de prompts, interpretação de payloads/erros e checklists de homologação.
+* <img height="25" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/claude/claude-original.svg" alt="Claude" title="Claude" /> **Claude:** Revisão de documentação técnica, organização de fluxos e leitura crítica de cenários.
+* <img height="25" src="https://cdn.simpleicons.org/n8n/EA4B71" alt="n8n" title="n8n" /> **n8n:** Orquestração de webhooks, automações operacionais e integrações entre serviços.
+* <img height="25" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/lovable/lovable-original.svg" alt="Claude" title="Claude" /> **Lovable:** Prototipagem rápida e validação visual de ideias/soluções sob demanda.
+* <img height="25" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/google/google-original.svg" alt="Gemini" title="Gemini" /> **Gemini:** Síntese de informações, pesquisa ágil e apoio em rotinas de trabalho.
+* <img height="25" src="./assets/icons/CHATGPT%202.svg" alt="ChatGPT" title="ChatGPT" /> **ChatGPT:** Rascunhos de prompts, interpretação de payloads/erros e checklists de homologação.
 
 <p align="left">
 
