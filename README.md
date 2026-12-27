@@ -49,6 +49,16 @@
 ---
 
 ### 🛠️ Ferramentas & Diagnóstico
+<p align="left">
+  <img height="50" src="./assets/icons/WOOCOMMERCE.svg" alt="WooCommerce" title="WooCommerce" />&nbsp;&nbsp;
+
+  <img height="50" src="./assets/icons/GIT.svg" alt="Git" title="Git" />&nbsp;&nbsp;
+
+  <img height="50" src="./assets/icons/LINUX.svg" alt="Linux" title="Linux" />&nbsp;&nbsp;
+
+  <img height="50" src="./assets/icons/MYSQL.svg" alt="Mysql" title="Mysql" />&nbsp;&nbsp;
+
+</p>
 
 ####  👨🏻‍💻 Dev
 <p align="left">
@@ -66,17 +76,30 @@
 
 #### 🛒 E-commerce
 <p align="left">
+
   <img height="50" src="./assets/icons/WOOCOMMERCE.svg" alt="WooCommerce" title="WooCommerce" />&nbsp;&nbsp;
 
+  <img height="50" src="./assets/icons/FLEXY.svg" alt="Flexy" title="Flexy" />&nbsp;&nbsp;
+
+  <img height="50" src="./assets/icons/LOJA INTEGRADA.svg" alt="Loja Integrada" title="Loja Integrada" />&nbsp;&nbsp;
+
+  <img height="50" src="./assets/icons/NUVEMSHOP.svg" alt="Nuvemshop" title="Nuvemshop" />&nbsp;&nbsp;
+
+  <img height="50" src="./assets/icons/WOOCOMMERCE.svg" alt="WooCommerce" title="WooCommerce" />&nbsp;&nbsp;
   
+
 </p>
 
 #### 🏪 Marketplaces e HUBs
 <p align="left">
-  <img height="50" src="./assets/icons/MERCADO%20LIVRE.svg" alt="Mercado Livre" title="Mercado Livre" />&nbsp;&nbsp;
+  <img height="50" src="./assets/icons/MERCADO LIVRE.svg" alt="Mercado Livre" title="Mercado Livre" />&nbsp;&nbsp;
+  
   <img height="50" src="./assets/icons/SHOPEE.svg" alt="Shopee" title="Shopee" />
 
+  <img height="50" src="./assets/icons/ANYMARKET.svg" alt="AnyMarket" title="AnyMarket" />&nbsp;&nbsp;
   
+  <img height="50" src="./assets/icons/TRAY.svg" alt="Tray" title="Tray" />&nbsp;&nbsp;
+
 </p>
 
 #### 💰 Financeiro
@@ -97,41 +120,9 @@
 ---
 
 
-
-
-
-
 <p align="left">
-  <img height="58" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original-wordmark.svg" alt="MySQL" title="MySQL / SQL" />
-  <img height="58" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postman/postman-original.svg" alt="Postman" title="Postman" />
-  <img height="58" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg" alt="Linux" title="Linux" />
-  <img height="58" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" alt="Python" title="Python" />
-  <img height="58" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" alt="Git" title="Git" />
-  <img height="58" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" alt="Java (Logs)" title="Java (Análise de Logs)" />
-  <img height="58" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" alt="VS Code" title="VS Code" />
 
-
-
-<img height="58" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/claude/claude-original.svg" alt="Claude" title="Claude" />
-
-
-
-
-
-
-
-
-<img height="58" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" alt="VS Code" title="VS Code" />
-
-<img height="58" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" alt="VS Code" title="VS Code" />
-
-<img height="58" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" alt="VS Code" title="VS Code" />
-
-<img height="58" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" alt="VS Code" title="VS Code" />
-
-<img height="58" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" alt="VS Code" title="VS Code" />
-
-
+  <img height="58" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/claude/claude-original.svg" alt="Claude" title="Claude" />
 
 
 </p>
