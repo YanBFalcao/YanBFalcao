@@ -40,90 +40,19 @@
   <img src="https://img.shields.io/badge/n8n-Workflows-EA4B71?style=for-the-badge&logo=n8n&logoColor=white" alt="n8n"/>
 </p>
 
-* **Lovable:** Prototipagem rápida e validação visual de ideias/soluções sob demanda.
-* **Claude:** Revisão de documentação técnica, organização de fluxos e leitura crítica de cenários.
-* **Gemini:** Síntese de informações, pesquisa ágil e apoio em rotinas de trabalho.
-* **ChatGPT:** Rascunhos de prompts, interpretação de payloads/erros e checklists de homologação.
-* **n8n:** Orquestração de webhooks, automações operacionais e integrações entre serviços.
+* <img height="20" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/claude/claude-original.svg" alt="Claude" title="Claude" /> **Claude:** Revisão de documentação técnica, organização de fluxos e leitura crítica de cenários.
+* <img height="20" src="https://cdn.simpleicons.org/n8n/EA4B71" alt="n8n" title="n8n" /> **n8n:** Orquestração de webhooks, automações operacionais e integrações entre serviços.
+* <img height="20" src="data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20fill%3D%22currentColor%22%20viewBox%3D%220%200%20600%20600%22%3E%3Cg%20transform%3D%22scale(25)%22%3E%3Cpath%20fill%3D%22url(%23devicon-lovable-icon-1-a)%22%20fill-rule%3D%22evenodd%22%20d%3D%22M7%200c4%200%207.2%203.2%207.2%207.1v2.7h2.3a7%207%200%200%201%200%2014.2H0V7.1A7%207%200%200%201%207%200%22%20clip-rule%3D%22evenodd%22%2F%3E%3Cdefs%3E%3CradialGradient%20id%3D%22devicon-lovable-icon-1-a%22%20cx%3D%220%22%20cy%3D%220%22%20r%3D%221%22%20gradientTransform%3D%22matrix(-1%2022.49999%20-30.45394%20-1.3535%2014%203)%22%20gradientUnits%3D%22userSpaceOnUse%22%3E%3Cstop%20offset%3D%22.3%22%20stop-color%3D%22%23FE7B02%22%2F%3E%3Cstop%20offset%3D%22.4%22%20stop-color%3D%22%23FE4230%22%2F%3E%3Cstop%20offset%3D%22.5%22%20stop-color%3D%22%23FE529A%22%2F%3E%3Cstop%20offset%3D%22.7%22%20stop-color%3D%22%23DD67EE%22%2F%3E%3Cstop%20offset%3D%22.9%22%20stop-color%3D%22%234B73FF%22%2F%3E%3C%2FradialGradient%3E%3C%2Fdefs%3E%3C%2Fg%3E%3C%2Fsvg%3E" alt="Lovable" title="Lovable" /> **Lovable:** Prototipagem rápida e validação visual de ideias/soluções sob demanda.
+* <img height="20" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/google/google-original.svg" alt="Gemini" title="Gemini" /> **Gemini:** Síntese de informações, pesquisa ágil e apoio em rotinas de trabalho.
+* <img height="20" src="data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20fill%3D%22none%22%20viewBox%3D%220%200%20600%20600%22%3E%3Cpath%20fill%3D%22%23000%22%20d%3D%22M557%20245.5a150%20150%200%200%200-12.8-122.7%20151%20151%200%200%200-162.8-72.5%20151.6%20151.6%200%200%200-256.9%2054.2%20150%20150%200%200%200-100%2072.5%20151%20151%200%200%200%2018.6%20177.5c-13.6%2040.8-9%2085.6%2012.8%20122.7%2032.8%2057%2098.6%2086.3%20162.9%2072.5a151.4%20151.4%200%200%200%20257-54.9A151.4%20151.4%200%200%200%20557%20245.6M331.5%20560.7c-26.3%200-51.7-9.1-72-26l3.6-2%20119.5-69c6-3.5%209.8-10%209.8-17V278.3l50.5%2029.2q.8.4%201%201.3v139.6c-.2%2062-50.4%20112.2-112.4%20112.3M90%20457.6a112%20112%200%200%201-13.4-75.3l3.6%202%20119.5%2069c6%203.6%2013.5%203.6%2019.6%200l146-84.2v58.3a2%202%200%200%201-.8%201.6l-121%2069.8A112.5%20112.5%200%200%201%2090%20457.6M58.5%20197.4c13.3-23%2034.2-40.4%2059.2-49.3V290c-.1%207%203.6%2013.5%209.7%2017l145.3%2083.8-50.5%2029.2q-.8.5-1.8%200L99.7%20350.3a112.6%20112.6%200%200%201-41.2-153.5zm415%2096.4-146-84.7%2050.5-29q.8-.6%201.8%200l120.7%2069.7a112.4%20112.4%200%200%201-16.9%20202.6v-142c-.2-6.9-4-13.2-10.2-16.6m50.2-75.6-3.6-2.1-119.3-69.6c-6-3.5-13.6-3.5-19.6%200l-146%2084.2v-58.3q0-1%20.7-1.5l120.8-69.7a112.5%20112.5%200%200%201%20167%20116.5zm-316%20103.4-50.5-29.1a2%202%200%200%201-1-1.4V151.9a112.5%20112.5%200%200%201%20184.4-86.4l-3.5%202-119.5%2069c-6%203.5-9.8%2010-9.8%2017zm27.4-59.2%2065-37.4%2065.2%2037.4v75l-65%2037.5-65-37.5z%22%2F%3E%3C%2Fsvg%3E" alt="OpenAI" title="OpenAI" /> **ChatGPT:** Rascunhos de prompts, interpretação de payloads/erros e checklists de homologação.
 
----
-
-### 🛠️ Ferramentas & Diagnóstico
-<p align="left">
-
-  <img height="50" src="./assets/icons/WOOCOMMERCE.svg" alt="WooCommerce" title="WooCommerce" />&nbsp;&nbsp;
-  <img height="50" src="./assets/icons/GIT.svg" alt="Git" title="Git" />&nbsp;&nbsp;
-  <img height="50" src="./assets/icons/LINUX.svg" alt="Linux" title="Linux" />&nbsp;&nbsp;
-  <img height="50" src="./assets/icons/MYSQL.svg" alt="MySQL" title="MySQL" />
-
-</p>
-
-####  👨🏻‍💻 Dev
 <p align="left">
 
 </p>
-
-#### 💬 Atendimento
-
-
-#### 🤝 CRM & Vendas
-
-
-#### 📊 Contábil
-
-
-#### 🛒 E-commerce
-<p align="left">
-
-  <img height="50" src="./assets/icons/WOOCOMMERCE.svg" alt="WooCommerce" title="WooCommerce" />&nbsp;&nbsp;
-
-  <img height="50" src="./assets/icons/FLEXY.svg" alt="Flexy" title="Flexy" />&nbsp;&nbsp;
-
-  <img height="50" src="./assets/icons/LOJA INTEGRADA.svg" alt="Loja Integrada" title="Loja Integrada" />&nbsp;&nbsp;
-
-  <img height="50" src="./assets/icons/NUVEMSHOP.svg" alt="Nuvemshop" title="Nuvemshop" />&nbsp;&nbsp;
-
-  <img height="50" src="./assets/icons/WOOCOMMERCE.svg" alt="WooCommerce" title="WooCommerce" />&nbsp;&nbsp;
-  
-
-</p>
-
-#### 🏪 Marketplaces e HUBs
-<p align="left">
-  <img height="50" src="./assets/icons/MERCADO LIVRE.svg" alt="Mercado Livre" title="Mercado Livre" />&nbsp;&nbsp;
-  
-  <img height="50" src="./assets/icons/SHOPEE.svg" alt="Shopee" title="Shopee" />
-
-  <img height="50" src="./assets/icons/ANYMARKET.svg" alt="AnyMarket" title="AnyMarket" />&nbsp;&nbsp;
-  
-  <img height="50" src="./assets/icons/TRAY.svg" alt="Tray" title="Tray" />&nbsp;&nbsp;
-
-</p>
-
-#### 💰 Financeiro
-
-
-#### 🧾 Fiscal
-
-
-#### 🚚 Logística
-
-
-#### 💳 PDV
-
-
-#### ⚙️ Serviços
-
 
 ---
 
 
-<p align="left">
-
-  <img height="58" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/claude/claude-original.svg" alt="Claude" title="Claude" />
-
-
-</p>
 
 ---
 
