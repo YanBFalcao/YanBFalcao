@@ -50,13 +50,11 @@
 
 ### 🛠️ Ferramentas & Diagnóstico
 <p align="left">
+
   <img height="50" src="./assets/icons/WOOCOMMERCE.svg" alt="WooCommerce" title="WooCommerce" />&nbsp;&nbsp;
-
   <img height="50" src="./assets/icons/GIT.svg" alt="Git" title="Git" />&nbsp;&nbsp;
-
   <img height="50" src="./assets/icons/LINUX.svg" alt="Linux" title="Linux" />&nbsp;&nbsp;
-
-  <img height="50" src="./assets/icons/MYSQL.svg" alt="Mysql" title="Mysql" />&nbsp;&nbsp;
+  <img height="50" src="./assets/icons/MYSQL.svg" alt="MySQL" title="MySQL" />
 
 </p>
 
