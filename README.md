@@ -19,17 +19,15 @@
 </div>
 
 ---
-
 ### 🚀 Sobre a minha atuação
 
 <blockquote>
   <p align="justify">
-    Atuo na implantação, parametrização, homologação e sustentação de ERPs, conectando e-commerces, hubs e CRMs via APIs REST/JSON, SQL e automações com n8n. Não sou desenvolvedor de software tradicional, mas uso ferramentas de IA e Vibe Coding (Lovable, Claude, Gemini e ChatGPT) na prática para prototipagem, fluxos, criação de soluções e apoio operacional, além de análise e diagnóstico via logs em Linux/Java, Go-Live e Customer Success.
+    Atuo na implantação, parametrização, homologação e sustentação de ERPs, conectando e-commerces, hubs e CRMs via APIs REST/JSON, SQL e automações com n8n. Não sou desenvolvedor de software tradicional, mas uso ferramentas de IA e Vibe Coding (Claude, N8N, Lovable, Gemini e ChatGPT) na prática para prototipagem, fluxos, criação de soluções e apoio operacional, além de análise e diagnóstico via logs em Linux/Java, Go-Live e Customer Success.
   </p>
 </blockquote>
 
 ---
-
 ### 🤖 IA & Vibe Coding no dia a dia
 
 <p align="center">
@@ -44,16 +42,79 @@
 * <img height="20" src="https://cdn.simpleicons.org/n8n/EA4B71" alt="n8n" title="n8n" /> **n8n:** Orquestração de webhooks, automações operacionais e integrações entre serviços.
 * <img height="20" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/lovable/lovable-original.svg" alt="Claude" title="Claude" /> **Lovable:** Prototipagem rápida e validação visual de ideias/soluções sob demanda.
 * <img height="20" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/google/google-original.svg" alt="Gemini" title="Gemini" /> **Gemini:** Síntese de informações, pesquisa ágil e apoio em rotinas de trabalho.
-* <img height="20" src="./assets/icons/CHATGPT 2.svg" alt="ChatGPT" title="ChatGPT" /> **ChatGPT:** Rascunhos de prompts, interpretação de payloads/erros e checklists de homologação.
+* <img height="20" src="./assets/icons/CHATGPT2.svg" alt="ChatGPT" title="ChatGPT" /> **ChatGPT:** Rascunhos de prompts, interpretação de payloads/erros e checklists de homologação.
 
 <p align="left">
-
-
-
 
 </p>
 
 ---
+### 🛠️ Outras Ferramentas do meu dia a dia
+
+
+  <img height="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/putty/putty-original.svg" alt="Putty" title="Putty" />
+
+  <img height="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original-wordmark.svg" alt="MySql" title="MySql" />   
+
+  <img height="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/java/java-original-wordmark.svg" alt="Java" title="Java" />
+  
+  <img height="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linux/linux-original.svg" alt="Linux" title="Linux" />
+
+  <img height="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/tomcat/tomcat-original-wordmark.svg" alt="Tomcat" title="Tomcat" />
+   
+  <img height="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/chrome/chrome-original-wordmark.svg" alt="Chrome" title="Chrome" />
+
+  <img height="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/firefox/firefox-original.svg" alt="Firefox" title="Firefox" />
+
+  <img height="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/dbeaver/dbeaver-original.svg" alt="Dbeaver" title="Dbeaver" />
+
+  <img height="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/docker/docker-original-wordmark.svg" alt="Docker" title="Docker" />
+
+  <img height="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original-wordmark.svg" alt="Git" title="Git" />
+
+  <img height="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/graphql/graphql-plain-wordmark.svg" alt="GraphQL" title="GraphQL" />
+ 
+  <img height="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/jenkins/jenkins-original.svg" alt="Jenkins" title="Jenkins" />
+
+  <img height="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/jira/jira-original-wordmark.svg" alt="Jira" title="Jira" />
+
+  <img height="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/jira/jira-original-wordmark.svg" alt="Jira" title="Jira" />
+
+  <img height="60" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/magento/magento-original-wordmark.svg" alt="Magento" title="Magento" />
+
+  <img height="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postman/postman-original.svg" alt="Jira" title="Jira" />
+
+  <img height="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original-wordmark.svg" alt="Jira" title="Jira" />
+
+
+ 
+  <img height="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original-wordmark.svg" alt="Jira" title="Jira" />
+
+<img height="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/slack/slack-original.svg" alt="Jira" title="Jira" />
+
+---
+### 📚 Em estudos
+
+  <img height="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/supabase/supabase-original.svg" alt="Supabase" title="Supabase" />
+
+  <img height="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/r/r-original.svg" alt="R" title="R" />
+
+  <img height="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/rstudio/rstudio-original.svg" alt="RStudio" title="RStudio" />
+
+
+          
+
+         
+
+          
+
+
+<img src="" />
+          
+
+
+---
+### 🚀 Sobre meu trabalho no setor de Implantação
 
 
 
