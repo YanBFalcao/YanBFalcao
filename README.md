@@ -78,3 +78,25 @@
 * **Go-Live & Continuidade:** Acompanhamento técnico na entrada em produção com testes integrados e resolução de gargalos junto a Customer Success para evitar churns.
 * **Diagnóstico Técnico:** Análise e manipulação de dados e payloads via **SQL, Postman, JSON e HTML**, além de investigação de erros e processos em **Java** para correções concretas.
 * **Processos & Documentação:** Padronização e melhoria contínua de fluxos de implantação, documentação técnica de integrações/extensões e orientação de clientes para adesão ao ERP.
+
+---
+<div align="center">
+
+  <p>
+    <strong>Yan Falcão</strong><br/>
+    <sub>Analista de Sistemas Pleno • Integrações ERP, APIs REST, Automações (n8n / Python) &amp; Implantação</sub>
+  </p>
+
+  <a href="https://www.linkedin.com/in/yanfalcao/">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+  </a>
+  <a href="https://github.com/YanBFalcao">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub"/>
+  </a>
+  <a href="mailto:yan-work@hotmail.com">
+    <img src="https://img.shields.io/badge/Email-0078D4?style=flat-square&logo=microsoftoutlook&logoColor=white" alt="Email"/>
+  </a>
+
+</div>
+
+
