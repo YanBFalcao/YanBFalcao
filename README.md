@@ -33,7 +33,7 @@
 * <img height="25" src="https://cdn.simpleicons.org/n8n/EA4B71" alt="n8n" title="n8n" /> **n8n:** Orquestração de webhooks, automações operacionais e integrações entre serviços.
 * <img height="25" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/lovable/lovable-original.svg" alt="Lovable" title="Lovable" /> **Lovable:** Prototipagem rápida e validação visual de ideias/soluções sob demanda.
 * <img height="25" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/google/google-original.svg" alt="Gemini" title="Gemini" /> **Gemini:** Síntese de informações, pesquisa ágil e apoio em rotinas de trabalho.
-* <img height="25" src="./assets/icons/CHATGPT2.svg" alt="ChatGPT" title="ChatGPT" /> **ChatGPT:** Rascunhos de prompts, interpretação de payloads/erros e checklists de homologação.
+* <img height="25" src="https://cdn.simpleicons.org/openai/10A37F" alt="ChatGPT" title="ChatGPT" /> **ChatGPT:** Rascunhos de prompts, interpretação de payloads/erros e checklists de homologação.
 
 ---
 ### 🛠️ Outras Ferramentas do meu dia a dia
