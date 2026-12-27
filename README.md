@@ -50,7 +50,7 @@
 
 ---
 ### 🛠️ Outras Ferramentas do meu dia a dia
-
+<p align="center">
 
   <img height="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/putty/putty-original.svg" alt="Putty" title="Putty" />
 
@@ -86,11 +86,10 @@
 
   <img height="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original-wordmark.svg" alt="Jira" title="Jira" />
 
+  <img height="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/slack/slack-original.svg" alt="Jira" title="Jira" />
 
- 
-  <img height="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original-wordmark.svg" alt="Jira" title="Jira" />
+</p>
 
-<img height="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/slack/slack-original.svg" alt="Jira" title="Jira" />
 
 ---
 ### 📚 Em estudos
