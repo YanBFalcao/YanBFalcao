@@ -29,21 +29,17 @@
 
 ---
 ### 🤖 IA & Vibe Coding no dia a dia
-
 * <img height="25" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/claude/claude-original.svg" alt="Claude" title="Claude" /> **Claude:** Revisão de documentação técnica, organização de fluxos e leitura crítica de cenários.
 * <img height="25" src="https://cdn.simpleicons.org/n8n/EA4B71" alt="n8n" title="n8n" /> **n8n:** Orquestração de webhooks, automações operacionais e integrações entre serviços.
 * <img height="25" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/lovable/lovable-original.svg" alt="Claude" title="Claude" /> **Lovable:** Prototipagem rápida e validação visual de ideias/soluções sob demanda.
 * <img height="25" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/google/google-original.svg" alt="Gemini" title="Gemini" /> **Gemini:** Síntese de informações, pesquisa ágil e apoio em rotinas de trabalho.
 * <img height="25" src="./assets/icons/CHATGPT%202.svg" alt="ChatGPT" title="ChatGPT" /> **ChatGPT:** Rascunhos de prompts, interpretação de payloads/erros e checklists de homologação.
-
 <p align="left">
-
 </p>
 
 ---
 ### 🛠️ Outras Ferramentas do meu dia a dia
 <div align="center">
-
   <img height="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/putty/putty-original.svg" alt="Putty" title="Putty" />&nbsp;
   <img height="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original-wordmark.svg" alt="MySql" title="MySql" />&nbsp;
   <img height="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/java/java-original-wordmark.svg" alt="Java" title="Java" />&nbsp;
@@ -66,14 +62,11 @@
   <img height="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vscode/vscode-original.svg" alt="VSCode" title="VSCode" />&nbsp;
   <img height="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/woocommerce/woocommerce-original.svg" alt="WooCommerce" title="WooCommerce" />&nbsp;
   <img height="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/canva/canva-original.svg" alt="Canva" title="Canva" />
-
 </div>
 
 ---
 ### 📚 Em estudos
-          
-<div align="center">
-
+<div align="center">   
   <img height="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/supabase/supabase-original.svg" alt="Supabase" title="Supabase" />&nbsp;
   <img height="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/r/r-original.svg" alt="R" title="R" />&nbsp;
   <img height="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/rstudio/rstudio-original.svg" alt="RStudio" title="RStudio" />&nbsp;
@@ -81,18 +74,11 @@
 </div>
                    
 ---
-### 🚀 Sobre meu trabalho no setor de Implantação
+### 🚀 Eu na Implantação da empresa UNO ERP
 
-
-
+* **Integrações ERP & APIs:** Configuração, validação e homologação de integrações entre o sistema **UNO ERP**, e-commerces e hubs de distribuição.
+* **Automação & IA (n8n):** Levantamento de requisitos e entrega de fluxos automatizados, relatórios e integrações inteligentes, além de capacitar o time no uso estratégico dessas ferramentas.
+* **Go-Live & Continuidade:** Acompanhamento técnico na entrada em produção com testes integrados e resolução de gargalos junto a Customer Success para evitar churns.
+* **Diagnóstico Técnico:** Análise e manipulação de dados e payloads via **SQL, Postman, JSON e HTML**, além de investigação de erros e processos em **Java** para correções concretas.
+* **Processos & Documentação:** Padronização e melhoria contínua de fluxos de implantação, documentação técnica de integrações/extensões e orientação de clientes para adesão ao ERP.
 ---
-
-### 📈 Mihas atividades
-
-<p>
-
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=YanBFalcao)
-
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=YanBFalcao&hide_progress=true)
-
-</p>
