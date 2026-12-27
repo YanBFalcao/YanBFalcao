@@ -84,7 +84,7 @@
 
   <p>
     <strong>Yan Falcão</strong><br/>
-    <sub>Analista de Sistemas Pleno • Integrações ERP, APIs REST, Automações (n8n / Python) &amp; Implantação</sub>
+    <sub>Analista de Implantação de Sistemas e Integrações • Integrações ERP, APIs REST, Automações (n8n / Python) &amp; Implantação</sub>
   </p>
 
   <a href="https://www.linkedin.com/in/yanfalcao/">
