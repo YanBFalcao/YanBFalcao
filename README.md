@@ -37,21 +37,47 @@
 ---
 ### 🛠️ Outras Ferramentas do meu dia a dia
 
-<p align="center">
-  <kbd><sup><strong>DEV &amp; IDEs</strong></sup> <img height="32" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" alt="Python" title="Python" /> <img height="32" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/java/java-original.svg" alt="Java" title="Java" /> <img height="32" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vscode/vscode-original.svg" alt="VSCode" title="VSCode" /></kbd>
-  <kbd><sup><strong>DADOS</strong></sup> <img height="32" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original.svg" alt="MySQL" title="MySQL" /> <img height="32" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/dbeaver/dbeaver-original.svg" alt="DBeaver" title="DBeaver" /></kbd>
-  <kbd><sup><strong>APIs</strong></sup> <img height="32" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postman/postman-original.svg" alt="Postman" title="Postman" /> <img height="32" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/swagger/swagger-original.svg" alt="Swagger" title="Swagger" /> <img height="32" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/graphql/graphql-plain.svg" alt="GraphQL" title="GraphQL" /></kbd>
-</p>
+<kbd><strong>💻 Dev &amp; IDEs</strong></kbd>
+<img height="28" align="absmiddle" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" alt="Python" title="Python" />
+<img height="28" align="absmiddle" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/java/java-original.svg" alt="Java" title="Java" />
+<img height="28" align="absmiddle" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vscode/vscode-original.svg" alt="VSCode" title="VSCode" />
+<br>
 
-<p align="center">
-  <kbd><sup><strong>INFRA &amp; CI/CD</strong></sup> <img height="30" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linux/linux-original.svg" alt="Linux" title="Linux" /> <img height="30" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/docker/docker-original.svg" alt="Docker" title="Docker" /> <img height="30" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/tomcat/tomcat-original.svg" alt="Tomcat" title="Tomcat" /><br><img height="30" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/jenkins/jenkins-original.svg" alt="Jenkins" title="Jenkins" /> <img height="30" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/putty/putty-original.svg" alt="PuTTY" title="PuTTY" /> <img height="30" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" alt="Git" title="Git" /></kbd>
-</p>
+<kbd><strong>🗄️ Banco de Dados</strong></kbd>
+<img height="28" align="absmiddle" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original.svg" alt="MySQL" title="MySQL" />
+<img height="28" align="absmiddle" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/dbeaver/dbeaver-original.svg" alt="DBeaver" title="DBeaver" />
+<br>
 
-<p align="center">
-  <kbd><sup><strong>E-COMMERCE</strong></sup> <img height="32" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/magento/magento-original.svg" alt="Magento" title="Magento" /> <img height="32" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/woocommerce/woocommerce-original.svg" alt="WooCommerce" title="WooCommerce" /></kbd>
-  <kbd><sup><strong>GESTÃO &amp; DESIGN</strong></sup> <img height="32" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/jira/jira-original.svg" alt="Jira" title="Jira" /> <img height="32" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/trello/trello-original.svg" alt="Trello" title="Trello" /> <img height="32" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/slack/slack-original.svg" alt="Slack" title="Slack" /> <img height="32" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/canva/canva-original.svg" alt="Canva" title="Canva" /></kbd>
-  <kbd><sup><strong>NAVEGADORES</strong></sup> <img height="32" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/chrome/chrome-original.svg" alt="Chrome" title="Chrome" /> <img height="32" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/firefox/firefox-original.svg" alt="Firefox" title="Firefox" /></kbd>
-</p>
+<kbd><strong>☁️ Infra &amp; CI/CD</strong></kbd>
+<img height="28" align="absmiddle" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linux/linux-original.svg" alt="Linux" title="Linux" />
+<img height="28" align="absmiddle" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/docker/docker-original.svg" alt="Docker" title="Docker" />
+<img height="28" align="absmiddle" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/tomcat/tomcat-original.svg" alt="Tomcat" title="Tomcat" />
+<img height="28" align="absmiddle" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/jenkins/jenkins-original.svg" alt="Jenkins" title="Jenkins" />
+<img height="28" align="absmiddle" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/putty/putty-original.svg" alt="PuTTY" title="PuTTY" />
+<img height="28" align="absmiddle" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" alt="Git" title="Git" />
+<br>
+
+<kbd><strong>🔌 APIs</strong></kbd>
+<img height="28" align="absmiddle" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postman/postman-original.svg" alt="Postman" title="Postman" />
+<img height="28" align="absmiddle" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/swagger/swagger-original.svg" alt="Swagger" title="Swagger" />
+<img height="28" align="absmiddle" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/graphql/graphql-plain.svg" alt="GraphQL" title="GraphQL" />
+<br>
+
+<kbd><strong>🛒 E-commerce</strong></kbd>
+<img height="28" align="absmiddle" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/magento/magento-original.svg" alt="Magento" title="Magento" />
+<img height="28" align="absmiddle" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/woocommerce/woocommerce-original.svg" alt="WooCommerce" title="WooCommerce" />
+<br>
+
+<kbd><strong>📋 Gestão &amp; Design</strong></kbd>
+<img height="28" align="absmiddle" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/jira/jira-original.svg" alt="Jira" title="Jira" />
+<img height="28" align="absmiddle" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/trello/trello-original.svg" alt="Trello" title="Trello" />
+<img height="28" align="absmiddle" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/slack/slack-original.svg" alt="Slack" title="Slack" />
+<img height="28" align="absmiddle" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/canva/canva-original.svg" alt="Canva" title="Canva" />
+<br>
+
+<kbd><strong>🌐 Navegadores</strong></kbd>
+<img height="28" align="absmiddle" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/chrome/chrome-original.svg" alt="Chrome" title="Chrome" />
+<img height="28" align="absmiddle" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/firefox/firefox-original.svg" alt="Firefox" title="Firefox" />
 
 ---
 ### 🚀 Implantação na UNO ERP
