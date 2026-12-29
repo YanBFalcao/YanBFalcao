@@ -37,7 +37,7 @@
 ---
 ### 🛠️ Outras Ferramentas do meu dia a dia
 
-### <kbd><strong>💻 Dev &amp; IDEs</strong></kbd>
+<kbd><strong>💻 Dev &amp; IDEs</strong></kbd>
 <img height="35" align="absmiddle" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" alt="Python" title="Python" />
 <img height="35" align="absmiddle" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/java/java-original.svg" alt="Java" title="Java" />
 <img height="35" align="absmiddle" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vscode/vscode-original.svg" alt="VSCode" title="VSCode" />
