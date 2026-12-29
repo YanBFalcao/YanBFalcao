@@ -37,15 +37,65 @@
 ---
 ### 🛠️ Outras Ferramentas do meu dia a dia
 
-| Categoria | Ferramentas |
-| :---: | :---: |
-| **💻 Linguagens & IDEs** | <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" height="32" alt="Python" title="Python" /> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/java/java-original.svg" height="32" alt="Java" title="Java" /> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vscode/vscode-original.svg" height="32" alt="VSCode" title="VSCode" /> |
-| **🗄️ Banco de Dados** | <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original.svg" height="32" alt="MySql" title="MySql" /> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/dbeaver/dbeaver-original.svg" height="32" alt="Dbeaver" title="Dbeaver" /> |
-| **☁️ Infra & CI/CD** | <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linux/linux-original.svg" height="32" alt="Linux" title="Linux" /> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/docker/docker-original.svg" height="32" alt="Docker" title="Docker" /> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/tomcat/tomcat-original.svg" height="32" alt="Tomcat" title="Tomcat" /> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/jenkins/jenkins-original.svg" height="32" alt="Jenkins" title="Jenkins" /> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/putty/putty-original.svg" height="32" alt="Putty" title="Putty" /> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" height="32" alt="Git" title="Git" /> |
-| **🔌 APIs & Integrações** | <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postman/postman-original.svg" height="32" alt="Postman" title="Postman" /> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/swagger/swagger-original.svg" height="32" alt="Swagger" title="Swagger" /> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/graphql/graphql-plain.svg" height="32" alt="GraphQL" title="GraphQL" /> |
-| **🛒 E-commerce** | <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/magento/magento-original.svg" height="32" alt="Magento" title="Magento" /> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/woocommerce/woocommerce-original.svg" height="32" alt="WooCommerce" title="WooCommerce" /> |
-| **📋 Gestão & Design** | <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/jira/jira-original.svg" height="32" alt="Jira" title="Jira" /> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/trello/trello-original.svg" height="32" alt="Trello" title="Trello" /> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/slack/slack-original.svg" height="32" alt="Slack" title="Slack" /> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/canva/canva-original.svg" height="32" alt="Canva" title="Canva" /> |
-| **🌐 Navegadores** | <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/chrome/chrome-original.svg" height="32" alt="Chrome" title="Chrome" /> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/firefox/firefox-original.svg" height="32" alt="Firefox" title="Firefox" /> |
+<table>
+  <thead>
+    <tr>
+      <th align="center">Categoria</th>
+      <th align="center" colspan="6">Ferramentas</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td align="center"><strong>💻 Linguagens &amp; IDEs</strong></td>
+      <td align="center"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" height="32" alt="Python" title="Python" /></td>
+      <td align="center"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/java/java-original.svg" height="32" alt="Java" title="Java" /></td>
+      <td align="center"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vscode/vscode-original.svg" height="32" alt="VSCode" title="VSCode" /></td>
+      <td></td><td></td><td></td>
+    </tr>
+    <tr>
+      <td align="center"><strong>🗄️ Banco de Dados</strong></td>
+      <td align="center"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original.svg" height="32" alt="MySql" title="MySql" /></td>
+      <td align="center"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/dbeaver/dbeaver-original.svg" height="32" alt="Dbeaver" title="Dbeaver" /></td>
+      <td></td><td></td><td></td><td></td>
+    </tr>
+    <tr>
+      <td align="center"><strong>☁️ Infra &amp; CI/CD</strong></td>
+      <td align="center"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linux/linux-original.svg" height="32" alt="Linux" title="Linux" /></td>
+      <td align="center"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/docker/docker-original.svg" height="32" alt="Docker" title="Docker" /></td>
+      <td align="center"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/tomcat/tomcat-original.svg" height="32" alt="Tomcat" title="Tomcat" /></td>
+      <td align="center"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/jenkins/jenkins-original.svg" height="32" alt="Jenkins" title="Jenkins" /></td>
+      <td align="center"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/putty/putty-original.svg" height="32" alt="Putty" title="Putty" /></td>
+      <td align="center"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" height="32" alt="Git" title="Git" /></td>
+    </tr>
+    <tr>
+      <td align="center"><strong>🔌 APIs &amp; Integrações</strong></td>
+      <td align="center"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postman/postman-original.svg" height="32" alt="Postman" title="Postman" /></td>
+      <td align="center"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/swagger/swagger-original.svg" height="32" alt="Swagger" title="Swagger" /></td>
+      <td align="center"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/graphql/graphql-plain.svg" height="32" alt="GraphQL" title="GraphQL" /></td>
+      <td></td><td></td><td></td>
+    </tr>
+    <tr>
+      <td align="center"><strong>🛒 E-commerce</strong></td>
+      <td align="center"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/magento/magento-original.svg" height="32" alt="Magento" title="Magento" /></td>
+      <td align="center"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/woocommerce/woocommerce-original.svg" height="32" alt="WooCommerce" title="WooCommerce" /></td>
+      <td></td><td></td><td></td><td></td>
+    </tr>
+    <tr>
+      <td align="center"><strong>📋 Gestão &amp; Design</strong></td>
+      <td align="center"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/jira/jira-original.svg" height="32" alt="Jira" title="Jira" /></td>
+      <td align="center"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/trello/trello-original.svg" height="32" alt="Trello" title="Trello" /></td>
+      <td align="center"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/slack/slack-original.svg" height="32" alt="Slack" title="Slack" /></td>
+      <td align="center"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/canva/canva-original.svg" height="32" alt="Canva" title="Canva" /></td>
+      <td></td><td></td>
+    </tr>
+    <tr>
+      <td align="center"><strong>🌐 Navegadores</strong></td>
+      <td align="center"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/chrome/chrome-original.svg" height="32" alt="Chrome" title="Chrome" /></td>
+      <td align="center"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/firefox/firefox-original.svg" height="32" alt="Firefox" title="Firefox" /></td>
+      <td></td><td></td><td></td><td></td>
+    </tr>
+  </tbody>
+</table>
 
 ---
 ### 🚀 Implantação na UNO ERP
